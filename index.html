@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portafolio Web</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Mi Portafolio</h1>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="#inicio"><i class="fas fa-home"></i> Inicio</a></li>
+                    <li><a href="#sobre-mi"><i class="fas fa-user"></i> Sobre Mí</a></li>
+                    <li><a href="#proyectos"><i class="fas fa-code"></i> Proyectos</a></li>
+                    <li><a href="#contacto"><i class="fas fa-envelope"></i> Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="inicio" class="hero">
+            <div class="hero-content">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=200&q=80" alt="Foto de perfil" class="profile-pic">
+                <h2>Hola, soy <span class="highlight">Alex Pérez</span></h2>
+                <p>Desarrollador Web Full Stack con pasión por crear soluciones innovadoras</p>
+                <div class="hero-buttons">
+                    <a href="#carta" class="btn"><i class="fas fa-envelope-open-text"></i> Carta de Presentación</a>
+                    <a href="Proyecto1.html" class="btn btn-secondary"><i class="fas fa-project-diagram"></i> Proyecto 1</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre-mi" class="section">
+            <h2><i class="fas fa-user"></i> Sobre Mí</h2>
+            <p>Soy un desarrollador con 5 años de experiencia en la creación de aplicaciones web modernas. Me especializo en JavaScript, React, Node.js y bases de datos SQL y NoSQL.</p>
+            <div class="skills">
+                <h3>Habilidades Técnicas</h3>
+                <div class="skill-list">
+                    <span class="skill-tag">HTML5</span>
+                    <span class="skill-tag">CSS3</span>
+                    <span class="skill-tag">JavaScript</span>
+                    <span class="skill-tag">React</span>
+                    <span class="skill-tag">Node.js</span>
+                    <span class="skill-tag">Git</span>
+                    <span class="skill-tag">MongoDB</span>
+                    <span class="skill-tag">SQL</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="carta" class="section carta-section">
+            <h2><i class="fas fa-envelope-open-text"></i> Carta de Presentación</h2>
+            <div class="carta-content">
+                <p><strong>Estimado/a reclutador/a:</strong></p>
+                <p>Me dirijo a usted para expresar mi interés en oportunidades de desarrollo web en su organización. A lo largo de mi carrera, he demostrado habilidades técnicas sólidas y capacidad para trabajar en equipo en entornos ágiles.</p>
+                <p>Mi experiencia abarca desde el desarrollo frontend con interfaces responsivas hasta la implementación de APIs robustas en el backend. Siempre busco aprender nuevas tecnologías y metodologías para mejorar mis habilidades y contribuir de manera efectiva a los proyectos.</p>
+                <p>Estoy convencido de que puedo aportar valor a su equipo con mi combinación de habilidades técnicas, capacidad de resolución de problemas y pasión por la innovación.</p>
+                <p>Quedo a su disposición para una entrevista y agradezco su tiempo y consideración.</p>
+                <p>Atentamente,<br><strong>Alex Pérez</strong></p>
+                
+                <div class="carta-buttons">
+                    <a href="#" class="btn" id="downloadBtn"><i class="fas fa-download"></i> Descargar Carta (PDF)</a>
+                    <a href="Proyecto1.html" class="btn btn-secondary"><i class="fas fa-project-diagram"></i> Ver Proyecto 1</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="proyectos" class="section">
+            <h2><i class="fas fa-code"></i> Mis Proyectos</h2>
+            <div class="proyectos-grid">
+                <div class="proyecto-card">
+                    <div class="proyecto-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <h3>E-commerce</h3>
+                    <p>Plataforma de comercio electrónico con carrito de compras y pasarela de pago.</p>
+                    <a href="Proyecto1.html" class="btn btn-small">Ver detalles</a>
+                </div>
+                <div class="proyecto-card">
+                    <div class="proyecto-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Dashboard Analytics</h3>
+                    <p>Panel de control con visualización de datos y gráficos interactivos.</p>
+                    <a href="#" class="btn btn-small">Próximamente</a>
+                </div>
+                <div class="proyecto-card">
+                    <div class="proyecto-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>App Móvil</h3>
+                    <p>Aplicación móvil para gestión de tareas con notificaciones push.</p>
+                    <a href="#" class="btn btn-small">Próximamente</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="section">
+            <h2><i class="fas fa-envelope"></i> Contacto</h2>
+            <div class="contacto-content">
+                <div class="contacto-info">
+                    <p><i class="fas fa-envelope"></i> alex.perez@ejemplo.com</p>
+                    <p><i class="fas fa-phone"></i> +34 123 456 789</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Barcelona, España</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <form id="contactForm" class="contacto-form">
+                    <input type="text" placeholder="Nombre" required>
+                    <input type="email" placeholder="Email" required>
+                    <textarea placeholder="Mensaje" rows="5" required></textarea>
+                    <button type="submit" class="btn">Enviar Mensaje</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Mi Portafolio. Todos los derechos reservados.</p>
+            <p class="footer-links">
+                <a href="Proyecto1.html">Proyecto 1</a> | 
+                <a href="#carta">Carta de Presentación</a> | 
+                <a href="#contacto">Contacto</a>
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
